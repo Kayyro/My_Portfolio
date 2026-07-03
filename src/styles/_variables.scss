@@ -1,0 +1,28 @@
+// Couleurs principales
+$bg-primary: #0F172A;
+$bg-surface: #1E293B;
+$border-color: #334155;
+
+// Texte
+$text-primary: #F8FAFC;
+$text-secondary: #64748B;
+$text-light: #E2E8F0;
+
+// Accent unique
+$accent: #22D3A5;
+$accent-hover: #1AB890;
+
+// Typographie
+$font-heading: 'JetBrains Mono', monospace;
+$font-body: 'Inter', sans-serif;
+
+// Espacements
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
+$spacing-lg: 4rem;
+$spacing-xl: 6rem;
+
+// Breakpoints (mobile-first)
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;

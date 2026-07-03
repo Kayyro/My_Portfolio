@@ -1,0 +1,100 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.timeline {
+  padding: $spacing-lg $spacing-md;
+
+  &__inner {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    color: $text-primary;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__accent {
+    color: $accent;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__item {
+    display: flex;
+    gap: $spacing-md;
+  }
+
+  &__marker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  &__dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: $accent;
+    border: 2px solid $bg-primary;
+    flex-shrink: 0;
+    margin-top: 4px;
+
+    .timeline__item--experience & {
+      background-color: $bg-primary;
+      border-color: $accent;
+    }
+  }
+
+  &__line {
+    width: 2px;
+    flex: 1;
+    background-color: $border-color;
+    margin: 0.5rem 0;
+    min-height: 40px;
+  }
+
+  &__content {
+    padding-bottom: $spacing-lg;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  &__date {
+    font-family: $font-heading;
+    font-size: 0.8rem;
+    color: $accent;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  &__event-title {
+    font-family: $font-heading;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  &__event-subtitle {
+    font-family: $font-heading;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: $text-secondary;
+  }
+
+  &__event-description {
+    font-family: $font-body;
+    font-size: 0.9rem;
+    color: $text-secondary;
+    line-height: 1.7;
+    margin-top: 0.25rem;
+  }
+}

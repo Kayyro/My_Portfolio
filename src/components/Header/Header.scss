@@ -1,0 +1,169 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid $border-color;
+
+  &__inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.25rem $spacing-md;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    font-family: $font-heading;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: $text-primary;
+    text-decoration: none;
+    letter-spacing: 0.05em;
+    z-index: 110; // Pour rester au-dessus du menu mobile ouvert
+
+    &:hover {
+      color: $text-primary;
+    }
+  }
+
+  &__logo-accent {
+    color: $accent;
+  }
+
+  /* --- LE BOUTON BURGER --- */
+  &__burger {
+    display: none; // cacher en format desktop
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 110;//reste au dessus de l'overla
+
+    &:focus {
+      outline: none;
+    }
+
+    &-line {
+      width: 100%;
+      height: 2px;
+      background-color: $text-primary;
+      transition: all 0.3s ease;
+    }
+
+    /* petite animation pour faire une croix une fois clique*/
+    &--open {
+      .header__burger-line:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+      }
+      .header__burger-line:nth-child(2) {
+        opacity: 0;
+      }
+      .header__burger-line:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+      }
+    }
+  }
+
+  /* --- LA NAVIGATION --- */
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+
+    //mobile
+    @media (max-width: 768px) {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 100%;
+      height: 100vh;
+      background-color: rgb(15, 23, 42);
+      flex-direction: column;
+      justify-content: center;
+      gap: 2rem; // plus d'espace entre les liens sur mobile
+      transition: right 0.3s ease-in-out;
+      z-index: 105;
+    }
+
+    /* quand le menu est actif*/
+    &--open {
+      right: 0; // il glisse vers la gauche pour devenir visible
+    }
+  }
+
+  &__link {
+    font-family: $font-heading;
+    font-size: 0.85rem;
+    color: $text-secondary;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    transition: color 0.2s ease;
+    position: relative;
+
+    @media (max-width: 768px) {
+      font-size: 1.2rem;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: $accent;
+      transition: width 0.2s ease;
+    }
+
+    &:hover {
+      color: $text-primary;
+
+      &::after {
+        width: 100%;
+      }
+    }
+
+    &--active {
+      color: $accent;
+
+      &::after {
+        width: 100%;
+      }
+    }
+
+    &--cta {
+      color: $accent;
+      border: 1px solid $accent;
+      padding: 0.4rem 1rem;
+      border-radius: 4px;
+
+      &::after {
+        display: none;
+      }
+
+      &:hover {
+        background-color: $accent;
+        color: $bg-primary;
+      }
+    }
+  }
+}
+
+/* --- AFFICHAGE DU BURGER SUR MOBILE --- */
+@media (max-width: 768px) {
+  .header__burger {
+    display: flex; //j'affiche le burger uniquement sur mobile
+  }
+}

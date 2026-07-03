@@ -1,0 +1,31 @@
+@use '../../styles/variables' as *;
+
+.filter-btn {
+  font-family: $font-heading;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: $text-secondary;
+  background: transparent;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.05em;
+
+  &:hover {
+    color: $text-primary;
+    border-color: $text-secondary;
+  }
+
+  &--active {
+    color: $bg-primary;
+    background-color: $accent;
+    border-color: $accent;
+
+    &:hover {
+      color: $bg-primary;
+      border-color: $accent;
+    }
+  }
+}

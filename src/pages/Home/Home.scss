@@ -1,0 +1,92 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.hero {
+  min-height: 100vh;
+  @include flex-center;
+  padding: $spacing-md;
+
+  &__content {
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+  }
+
+  &__hello {
+    font-family: $font-heading;
+    color: $accent;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+  }
+
+  &__name {
+    font-family: $font-heading;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    color: $text-primary;
+    line-height: 1.1;
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    font-weight: 600;
+    color: $text-secondary;
+  }
+
+  &__accent {
+    color: $accent;
+  }
+
+  &__description {
+    font-family: $font-body;
+    color: $text-secondary;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-top: $spacing-xs;
+  }
+
+  &__cta {
+    display: flex;
+    gap: $spacing-sm;
+    flex-wrap: wrap;
+    margin-top: $spacing-sm;
+  }
+}
+
+.btn {
+  font-family: $font-heading;
+  font-size: 0.9rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+
+  &--primary {
+    background-color: $accent;
+    color: $bg-primary;
+    border: 2px solid $accent;
+    font-weight: 700;
+
+    &:hover {
+      background-color: $accent-hover;
+      border-color: $accent-hover;
+      color: $bg-primary;
+    }
+  }
+
+  &--outline {
+    background-color: transparent;
+    color: $accent;
+    border: 2px solid $accent;
+
+    &:hover {
+      background-color: $accent;
+      color: $bg-primary;
+    }
+  }
+}

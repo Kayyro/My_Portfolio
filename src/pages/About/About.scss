@@ -1,0 +1,59 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.about {
+  padding: $spacing-lg $spacing-md;
+
+  &__inner {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    color: $text-primary;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__accent {
+    color: $accent;
+  }
+
+  &__pitch {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-lg;
+  }
+
+  &__block {
+    display: flex;
+    gap: $spacing-md;
+    align-items: flex-start;
+  }
+
+  &__number {
+    font-family: $font-heading;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: $border-color;
+    line-height: 1;
+    min-width: 60px;
+  }
+
+  &__subtitle {
+    font-family: $font-heading;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: $accent;
+    margin-bottom: $spacing-xs;
+  }
+
+  &__text {
+    font-family: $font-body;
+    color: $text-secondary;
+    line-height: 1.8;
+    font-size: 1rem;
+  }
+}
