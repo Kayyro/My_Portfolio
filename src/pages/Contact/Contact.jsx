@@ -66,7 +66,7 @@ function Contact() {
           {/*message si formulaire soumis*/}
           {isSubmitted ? (
             <div className="contact__success">
-              <h3>Merci {formData.name || 'pour votre message'} ! 🎉</h3>
+              <h2>Merci {formData.name || 'pour votre message'} ! 🎉</h2>
               <p>Votre client de messagerie vient de s'ouvrir. Si ce n'est pas le cas, vous pouvez m'écrire directement sur l'adresse à droite.</p>
               <button onClick={() => setIsSubmitted(false)} className="contact__btn-back">
                 Renvoyer un message
