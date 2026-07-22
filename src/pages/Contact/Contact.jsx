@@ -14,7 +14,7 @@ function Contact() {
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
-    // supprime l'erreur a partir du momment ou je tape du texute
+    // supprime l'erreur a partir du mommment ou je tape du texute
     if (errors[e.target.name]) {
       setErrors({ ...errors, [e.target.name]: '' });
     }
@@ -132,7 +132,7 @@ function Contact() {
             <div className="contact__block">
               <span className="contact__block-label">GitHub</span>
               <a href="https://github.com/Kayyro" target="_blank" rel="noopener noreferrer" className="contact__block-value">
-                github.com/Kayyro
+                github.com/RobinE0810
               </a>
             </div>
             <div className="contact__block">

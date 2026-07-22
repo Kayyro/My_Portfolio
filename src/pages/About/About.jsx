@@ -77,11 +77,13 @@ function About() {
             <span className="about__number">06</span>
             <div>
               <h2 className="about__subtitle">Projection et ambitions</h2>
-              <p className="about__text">
-                Je recherche une alternance de 12 mois pour mettre cette polyvalence Full-Stack
-                au service d'une équipe, idéalement dans la région Aix-Marseille, où je pourrai
-                continuer à monter en compétences sur des architectures back-end robustes tout en
-                perfectionnant mes interfaces React.
+                <p className="about__text">
+                Je recherche une alternance pour mettre cette polyvalence Full-Stack
+                au service d'une équipe, idéalement dans la région Aix-Marseille,
+                où je pourrai continuer à monter en compétences sur des architectures
+                back-end robustes tout en perfectionnant mes interfaces React.
+                À terme, j'envisage de poursuivre en Master pour approfondir
+                mon expertise et évoluer vers des responsabilités techniques plus avancées.
               </p>
             </div>
           </div>

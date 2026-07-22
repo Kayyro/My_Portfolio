@@ -9,7 +9,7 @@ const projects = [
     type: 'Back-End',
     description: 'API REST complète pour une application de notation de livres. Authentification JWT, gestion sécurisée des mots de passe et optimisation des images en WebP (Green Code).',
     stack: ['Node.js', 'Express', 'MongoDB', 'JWT', 'bcrypt', 'Multer', 'Sharp'],
-    github: 'https://github.com/Kayyro/MonVieuxGrimoire-',
+    github: 'https://github.com/RobinE0810/MonVieuxGrimoire-',
     demo: null,
   },
   {
@@ -18,7 +18,7 @@ const projects = [
     type: 'Front-End',
     description: 'Application front-end de location immobilière entre particuliers. Interface React avec navigation multi-pages, galerie d\'images interactive et composants réutilisables.',
     stack: ['React', 'Vite', 'React Router', 'Sass'],
-    github: 'https://github.com/Kayyro',
+    github: 'https://github.com/RobinE0810/kasa',
     demo: null,
   },
   {
@@ -27,7 +27,7 @@ const projects = [
     type: 'Front-End',
     description: 'Portfolio dynamique pour une architecte d\'intérieur. Galerie filtrable, authentification JWT et interface d\'administration en modal, développés en JavaScript natif.',
     stack: ['JavaScript ES6+', 'HTML5', 'CSS3', 'Fetch API', 'JWT'],
-    github: 'https://github.com/Kayyro',
+    github: 'https://github.com/RobinE0810/Portfolio-architecte-sophie-bluel',
     demo: null,
   },
 ];

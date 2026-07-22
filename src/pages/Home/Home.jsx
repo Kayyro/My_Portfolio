@@ -10,11 +10,11 @@ function Home() {
         <h2 className="hero__title">
           Développeur <span className="hero__accent">Full-Stack</span> Junior
         </h2>
-        <p className="hero__description">
-          Passionné par la création de solutions web de bout en bout —
-          de l'API REST à l'interface React.
-          Basé à Marseille, je recherche une alternance de 12 mois.
-        </p>
+          <p className="hero__description">
+            Passionné par la création de solutions web de bout en bout —
+            de l'API REST à l'interface React.
+            Basé à Marseille, je recherche une alternance en développement Full-Stack.
+          </p>
         <div className="hero__cta">
           <Link to="/projects" className="btn btn--primary">
             Voir mes projets
